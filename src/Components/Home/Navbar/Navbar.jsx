@@ -24,7 +24,7 @@ const Navbar = () => {
             <div className="navbar-container">
                 {/* brand name */}
                 <div className='brand-container'>
-                    <a href="#Home"><img src="/amazon_logo.png" alt="amazon" className='amazon-image' /></a>
+                    <a href="#Home"><img src="https://res.cloudinary.com/dynzcyksv/image/upload/v1756615687/amazon_logo_sbmihj.png" alt="amazon" className='amazon-image' /></a>
                 </div>
 
                 {/* location */}
