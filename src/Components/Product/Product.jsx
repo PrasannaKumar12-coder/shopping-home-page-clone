@@ -303,7 +303,7 @@ const Product = () => {
 
                 <div className='logo-details'>
                     <div>
-                        <img src='/amazon_logo.png' className='amazon-logo-footer' alt='amazon logo' />
+                        <img src='https://res.cloudinary.com/dynzcyksv/image/upload/v1756615687/amazon_logo_sbmihj.png' className='amazon-logo-footer' alt='amazon logo' />
                     </div>
 
                     <div style={{ display: "flex", gap: "20px" }}>

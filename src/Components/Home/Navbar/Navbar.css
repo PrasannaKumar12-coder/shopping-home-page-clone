@@ -58,8 +58,9 @@
 }
 
 .location-image {
-    height: 18px;
+    margin-top: -10px;
     margin-right: 5px;
+    font-size: 25px;
     width: auto;
 }
 
@@ -275,7 +276,8 @@
     }
 
     .location-image {
-        height: 15px;
+        margin-top: 5px;
+        font-size: 20px;
 
     }
 
@@ -404,7 +406,8 @@
     }
 
     .location-image {
-        height: 7px;
+        margin-top: 2px;
+       font-size: 7px;
         margin-right: -1px;
     }
 

@@ -7,6 +7,7 @@ import { styled } from '@mui/material/styles';
 import IconButton from '@mui/material/IconButton';
 import Badge, { badgeClasses } from '@mui/material/Badge';
 import ShoppingCartIcon from '@mui/icons-material/ShoppingCartOutlined';
+import { CiLocationOn } from "react-icons/ci";
 
 import './Navbar.css';
 import './BottomNavbar.css'
@@ -30,7 +31,7 @@ const Navbar = () => {
                 {/* location */}
                 <div className='location-container'>
                     <div className='location-icon'>
-                        <img src="/location_icon.png" alt="location" className='location-image' />
+                        <span className='location-image' ><CiLocationOn/></span>
                     </div>
                     <div className='location-text'>
                         <p className='delivery-text'>Delivering to Tanuku 534211</p>
