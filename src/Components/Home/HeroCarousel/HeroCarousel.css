@@ -1,0 +1,37 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 40px;
+    height: 40px;
+    background-size: 100% 100%;
+}
+
+.carousel-control-prev {
+    left: -4%;
+    /* Move it horizontally */
+    top: -56%;
+    /* Move it vertically */
+}
+
+.carousel-control-next {
+    right: -4%;
+    top: -56%;
+}
+
+.carousel-item img {
+    mask-image: linear-gradient(to bottom, #000000 50%, transparent 100%);
+}
+
+@media screen and (max-width:426px) {
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        width: 15px !important;
+        height: 15px !important;
+    }
+}
